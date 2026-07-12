@@ -1,1 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
 @import "tailwindcss";
+
+* {
+    
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+}
+
+body {
+    
+    background-color: #F8FAFC;
+    color: #1E293B;
+}
